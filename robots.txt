@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://iingmuslih.github.io/sitemap.xml
+Sitemap: https://ricanov581-code.github.io/iingmuslih.github.io/sitemap.xml
